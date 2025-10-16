@@ -1,0 +1,19 @@
+{
+  // Name of the Worker
+  "name": "replace-visible-text",
+
+  // Entry point for your Worker code
+  "main": "src/worker.ts",
+
+  // Cloudflare compatibility date (always set this!)
+  "compatibility_date": "2025-10-15",
+
+  // Optional: only apply to specific pages
+  "routes": [
+    {
+      // Matches exactly this page
+      "pattern": "creaorkest.org/concerten/lenteconcerten-2011",
+      "zone_name": "creaorkest.org"
+    }
+  ]
+}
