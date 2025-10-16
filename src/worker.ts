@@ -3,7 +3,7 @@ const TARGET_PATH = "/concerten/lenteconcerten-2011";
 const SEARCH_TEXT = "Concert voorbij";
 const REPLACEMENT_TEXT = "Dit concert is voorbij";
 
-const CASE_SENSITIVE = false;
+const CASE_SENSITIVE = true;
 const WHOLE_WORD = false;
 const MAX_REPLACEMENTS = 0; // 0 = unlimited
 

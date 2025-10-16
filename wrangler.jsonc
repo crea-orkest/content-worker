@@ -15,5 +15,12 @@
       "pattern": "creaorkest.org/concerten/lenteconcerten-2011",
       "zone_name": "creaorkest.org"
     }
-  ]
+  ],
+  "observability": {
+    "logs": {
+      "enabled": true,
+      "head_sampling_rate": 1,
+      "invocation_logs": true
+    }
+  }
 }
