@@ -1,0 +1,10 @@
+{
+  "$schema": "https://json.schemastore.org/tsconfig",
+  "compilerOptions": {
+    "types": ["@cloudflare/workers-types"],
+    "lib": ["ESNext", "WebWorker", "WebWorker.AsyncIterable"],
+    "outDir": "dist",
+    "rootDir": "src",
+    "strict": true
+  }
+}

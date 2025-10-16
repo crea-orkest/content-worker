@@ -1,0 +1,8 @@
+name = "replace-visible-text"
+main = "src/worker.ts"
+compatibility_date = "2025-10-15"
+
+# Route only the page(s) you want to modify
+routes = [
+  { pattern = "creaorkest.org/concerten/lenteconcerten-2011", zone_name = "creaorkest.org" }
+]
